@@ -1,0 +1,6 @@
+• Course ID / Code: CS101 or CRS-2026-01
+• Course Title: Introduction to Web Development or Foundations of Data Analysis
+• Category / Department: Computer Science / Business Studies
+• Instructor: Sample name (e.g., Alex Rivera or John Doe)
+• Duration & Credits: e.g., 8 weeks, 4 credits
+• Status / Enrollment: Active, Draft, or 35 / 50 enrolled
