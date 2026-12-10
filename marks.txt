@@ -1,0 +1,6 @@
+
+Student ID	Student Name	Class	Math (/100)	Science (/100)	English (/100)	Total (/300)	Percentage
+STU-101
+	Aarav Sharma	10-A	88	92	81	261	87.0%
+STU-102
+	Diya Nair	10-A	95	89	90	274	91.3%
