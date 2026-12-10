@@ -1,4 +1,4 @@
-
+adding my name pallavi
 Student ID	Name	Grade / Course	Email (Dummy)	Status
 STU101
 	Aarav Sharma	12th Standard	aarav.sharma@example.com	Enrolled
