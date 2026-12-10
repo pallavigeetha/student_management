@@ -1,0 +1,10 @@
+
+Student ID	Name	Grade / Course	Email (Dummy)	Status
+STU101
+	Aarav Sharma	12th Standard	aarav.sharma@example.com	Enrolled
+STU102
+	Priya Nair	B.Sc Computer Science	priya.nair@example.com	Enrolled
+STU103
+	Rohan Verma	B.Tech IT	rohan.verma@example.com	Enrolled
+STU104
+	Ananya Rao	B.A English	ananya.rao@example.com	Graduated
